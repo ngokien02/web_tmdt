@@ -1,0 +1,168 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Kienvip\\LapTrinh\\LTWeb\\ThucTap\\APIKIOTVIET_WEB\\WebMau_1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6C6C8D71-C93B-4324-9209-E4042DB1523A}|D:\\Kienvip\\LapTrinh\\LTWeb\\ThucTap\\APIKIOTVIET_WEB\\WebMau_1\\source|d:\\kienvip\\laptrinh\\ltweb\\thuctap\\apikiotviet_web\\webmau_1\\source\\_compt\\products.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6C6C8D71-C93B-4324-9209-E4042DB1523A}|D:\\Kienvip\\LapTrinh\\LTWeb\\ThucTap\\APIKIOTVIET_WEB\\WebMau_1\\source|solutionrelative:source\\_compt\\products.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C6C8D71-C93B-4324-9209-E4042DB1523A}|D:\\Kienvip\\LapTrinh\\LTWeb\\ThucTap\\APIKIOTVIET_WEB\\WebMau_1\\source|d:\\kienvip\\laptrinh\\ltweb\\thuctap\\apikiotviet_web\\webmau_1\\source\\app_code\\viewmodels\\vm_product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C6C8D71-C93B-4324-9209-E4042DB1523A}|D:\\Kienvip\\LapTrinh\\LTWeb\\ThucTap\\APIKIOTVIET_WEB\\WebMau_1\\source|solutionrelative:source\\app_code\\viewmodels\\vm_product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C6C8D71-C93B-4324-9209-E4042DB1523A}|D:\\Kienvip\\LapTrinh\\LTWeb\\ThucTap\\APIKIOTVIET_WEB\\WebMau_1\\source|d:\\kienvip\\laptrinh\\ltweb\\thuctap\\apikiotviet_web\\webmau_1\\source\\app_code\\viewmodels\\vm_categories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C6C8D71-C93B-4324-9209-E4042DB1523A}|D:\\Kienvip\\LapTrinh\\LTWeb\\ThucTap\\APIKIOTVIET_WEB\\WebMau_1\\source|solutionrelative:source\\app_code\\viewmodels\\vm_categories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C6C8D71-C93B-4324-9209-E4042DB1523A}|D:\\Kienvip\\LapTrinh\\LTWeb\\ThucTap\\APIKIOTVIET_WEB\\WebMau_1\\source|d:\\kienvip\\laptrinh\\ltweb\\thuctap\\apikiotviet_web\\webmau_1\\source\\admin\\category\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6C6C8D71-C93B-4324-9209-E4042DB1523A}|D:\\Kienvip\\LapTrinh\\LTWeb\\ThucTap\\APIKIOTVIET_WEB\\WebMau_1\\source|solutionrelative:source\\admin\\category\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C6C8D71-C93B-4324-9209-E4042DB1523A}|D:\\Kienvip\\LapTrinh\\LTWeb\\ThucTap\\APIKIOTVIET_WEB\\WebMau_1\\source|d:\\kienvip\\laptrinh\\ltweb\\thuctap\\apikiotviet_web\\webmau_1\\source\\app_code\\entiies\\pp_category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C6C8D71-C93B-4324-9209-E4042DB1523A}|D:\\Kienvip\\LapTrinh\\LTWeb\\ThucTap\\APIKIOTVIET_WEB\\WebMau_1\\source|solutionrelative:source\\app_code\\entiies\\pp_category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C6C8D71-C93B-4324-9209-E4042DB1523A}|D:\\Kienvip\\LapTrinh\\LTWeb\\ThucTap\\APIKIOTVIET_WEB\\WebMau_1\\source|d:\\kienvip\\laptrinh\\ltweb\\thuctap\\apikiotviet_web\\webmau_1\\source\\_compt\\product_single.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6C6C8D71-C93B-4324-9209-E4042DB1523A}|D:\\Kienvip\\LapTrinh\\LTWeb\\ThucTap\\APIKIOTVIET_WEB\\WebMau_1\\source|solutionrelative:source\\_compt\\product_single.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C6C8D71-C93B-4324-9209-E4042DB1523A}|D:\\Kienvip\\LapTrinh\\LTWeb\\ThucTap\\APIKIOTVIET_WEB\\WebMau_1\\source|d:\\kienvip\\laptrinh\\ltweb\\thuctap\\apikiotviet_web\\webmau_1\\source\\app_code\\entiies\\pp_product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C6C8D71-C93B-4324-9209-E4042DB1523A}|D:\\Kienvip\\LapTrinh\\LTWeb\\ThucTap\\APIKIOTVIET_WEB\\WebMau_1\\source|solutionrelative:source\\app_code\\entiies\\pp_product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C6C8D71-C93B-4324-9209-E4042DB1523A}|D:\\Kienvip\\LapTrinh\\LTWeb\\ThucTap\\APIKIOTVIET_WEB\\WebMau_1\\source|d:\\kienvip\\laptrinh\\ltweb\\thuctap\\apikiotviet_web\\webmau_1\\source\\app_code\\kiotvietapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C6C8D71-C93B-4324-9209-E4042DB1523A}|D:\\Kienvip\\LapTrinh\\LTWeb\\ThucTap\\APIKIOTVIET_WEB\\WebMau_1\\source|solutionrelative:source\\app_code\\kiotvietapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "create.cshtml",
+              "DocumentMoniker": "D:\\Kienvip\\LapTrinh\\LTWeb\\ThucTap\\APIKIOTVIET_WEB\\WebMau_1\\source\\admin\\category\\create.cshtml",
+              "RelativeDocumentMoniker": "source\\admin\\category\\create.cshtml",
+              "ToolTip": "D:\\Kienvip\\LapTrinh\\LTWeb\\ThucTap\\APIKIOTVIET_WEB\\WebMau_1\\source\\admin\\category\\create.cshtml",
+              "RelativeToolTip": "source\\admin\\category\\create.cshtml",
+              "ViewState": "AgIAAIcAAAAAAAAAAAAAAJEAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-17T09:28:47.166Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "product_single.cshtml",
+              "DocumentMoniker": "D:\\Kienvip\\LapTrinh\\LTWeb\\ThucTap\\APIKIOTVIET_WEB\\WebMau_1\\source\\_compt\\product_single.cshtml",
+              "RelativeDocumentMoniker": "source\\_compt\\product_single.cshtml",
+              "ToolTip": "D:\\Kienvip\\LapTrinh\\LTWeb\\ThucTap\\APIKIOTVIET_WEB\\WebMau_1\\source\\_compt\\product_single.cshtml",
+              "RelativeToolTip": "source\\_compt\\product_single.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-17T08:48:49.176Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "VM_Product.cs",
+              "DocumentMoniker": "D:\\Kienvip\\LapTrinh\\LTWeb\\ThucTap\\APIKIOTVIET_WEB\\WebMau_1\\source\\app_code\\ViewModels\\VM_Product.cs",
+              "RelativeDocumentMoniker": "source\\app_code\\ViewModels\\VM_Product.cs",
+              "ToolTip": "D:\\Kienvip\\LapTrinh\\LTWeb\\ThucTap\\APIKIOTVIET_WEB\\WebMau_1\\source\\app_code\\ViewModels\\VM_Product.cs",
+              "RelativeToolTip": "source\\app_code\\ViewModels\\VM_Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T08:01:01.177Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "VM_Categories.cs",
+              "DocumentMoniker": "D:\\Kienvip\\LapTrinh\\LTWeb\\ThucTap\\APIKIOTVIET_WEB\\WebMau_1\\source\\app_code\\ViewModels\\VM_Categories.cs",
+              "RelativeDocumentMoniker": "source\\app_code\\ViewModels\\VM_Categories.cs",
+              "ToolTip": "D:\\Kienvip\\LapTrinh\\LTWeb\\ThucTap\\APIKIOTVIET_WEB\\WebMau_1\\source\\app_code\\ViewModels\\VM_Categories.cs",
+              "RelativeToolTip": "source\\app_code\\ViewModels\\VM_Categories.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T08:00:58.393Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "KiotVietAPI.cs",
+              "DocumentMoniker": "D:\\Kienvip\\LapTrinh\\LTWeb\\ThucTap\\APIKIOTVIET_WEB\\WebMau_1\\source\\app_code\\KiotVietAPI.cs",
+              "RelativeDocumentMoniker": "source\\app_code\\KiotVietAPI.cs",
+              "ToolTip": "D:\\Kienvip\\LapTrinh\\LTWeb\\ThucTap\\APIKIOTVIET_WEB\\WebMau_1\\source\\app_code\\KiotVietAPI.cs",
+              "RelativeToolTip": "source\\app_code\\KiotVietAPI.cs",
+              "ViewState": "AgIAAEkAAAAAAAAAAAAkwFwAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T08:00:49.402Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PP_Product.cs",
+              "DocumentMoniker": "D:\\Kienvip\\LapTrinh\\LTWeb\\ThucTap\\APIKIOTVIET_WEB\\WebMau_1\\source\\app_code\\Entiies\\PP_Product.cs",
+              "RelativeDocumentMoniker": "source\\app_code\\Entiies\\PP_Product.cs",
+              "ToolTip": "D:\\Kienvip\\LapTrinh\\LTWeb\\ThucTap\\APIKIOTVIET_WEB\\WebMau_1\\source\\app_code\\Entiies\\PP_Product.cs",
+              "RelativeToolTip": "source\\app_code\\Entiies\\PP_Product.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T08:00:42.198Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PP_Category.cs",
+              "DocumentMoniker": "D:\\Kienvip\\LapTrinh\\LTWeb\\ThucTap\\APIKIOTVIET_WEB\\WebMau_1\\source\\app_code\\Entiies\\PP_Category.cs",
+              "RelativeDocumentMoniker": "source\\app_code\\Entiies\\PP_Category.cs",
+              "ToolTip": "D:\\Kienvip\\LapTrinh\\LTWeb\\ThucTap\\APIKIOTVIET_WEB\\WebMau_1\\source\\app_code\\Entiies\\PP_Category.cs",
+              "RelativeToolTip": "source\\app_code\\Entiies\\PP_Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAsAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T07:48:35.14Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "products.cshtml",
+              "DocumentMoniker": "D:\\Kienvip\\LapTrinh\\LTWeb\\ThucTap\\APIKIOTVIET_WEB\\WebMau_1\\source\\_compt\\products.cshtml",
+              "RelativeDocumentMoniker": "source\\_compt\\products.cshtml",
+              "ToolTip": "D:\\Kienvip\\LapTrinh\\LTWeb\\ThucTap\\APIKIOTVIET_WEB\\WebMau_1\\source\\_compt\\products.cshtml",
+              "RelativeToolTip": "source\\_compt\\products.cshtml",
+              "ViewState": "AgIAADYAAAAAAAAAAAAAAD8AAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-14T02:45:09.259Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
